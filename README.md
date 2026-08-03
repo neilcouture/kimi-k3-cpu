@@ -13,6 +13,7 @@ And here is the command to launch it on an aws r8i.96x instance:
 ```bash
 numactl --interleave=all ./target/release/rabbit --model /data/hf/hub/kimi-k3 --serve --port 8000 --expert-cache 896 --no-usage-cache --preload-experts --threads 48 --numa --numa-threads 192
 ```
+## Now Back To Rabbit:
 
 **Small hops, immense models.** A Rust engine that runs frontier open-weight MoE models on a
 single machine. The dense part stays resident in RAM; the routed experts stream from disk on
