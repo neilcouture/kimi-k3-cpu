@@ -1,6 +1,13 @@
+
 <p align="center">
   <img src="assets/rabbit.svg" width="500" alt="rabbit — small hops, immense models">
 </p>
+
+**Please see the following branch for an optimized version of rabbit for Kimi K3:**
+https://github.com/neilcouture/kimi-k3-cpu/tree/optimize-performance
+```bash
+ numactl --interleave=all ./target/release/rabbit --model /data/hf/hub/kimi-k3 --serve --port 8000 --expert-cache 896 --no-usage-cache --preload-experts --threads 48 --numa --numa-threads 192
+```
 
 **Small hops, immense models.** A Rust engine that runs frontier open-weight MoE models on a
 single machine. The dense part stays resident in RAM; the routed experts stream from disk on
