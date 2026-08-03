@@ -3,7 +3,7 @@
   <img src="assets/rabbit.svg" width="500" alt="rabbit — small hops, immense models">
 </p>
 
-# PR Pending:
+## PR Pending:
 
 **Please see the following branch for an optimized version of rabbit for Kimi K3:**
 https://github.com/neilcouture/kimi-k3-cpu/tree/optimize-performance
